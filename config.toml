@@ -1,0 +1,12 @@
+[server]
+headless = false
+address = "localhost"
+port = 8501
+
+[theme]
+base="dark"
+primaryColor="#00C9FF"
+backgroundColor="#0A0F1C"
+secondaryBackgroundColor="#141E30"
+textColor="#E2E8F0"
+font="sans serif"
